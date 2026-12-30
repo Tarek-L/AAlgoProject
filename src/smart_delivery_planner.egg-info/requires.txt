@@ -1,0 +1,11 @@
+
+[data]
+numpy>=1.24
+
+[dev]
+pytest>=7.4
+numpy>=1.24
+matplotlib>=3.7
+
+[plots]
+matplotlib>=3.7

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "smart-delivery-planner"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = []
+[project.optional-dependencies]
+data = ["numpy>=1.24"]
+plots = ["matplotlib>=3.7"]
+dev = ["pytest>=7.4", "numpy>=1.24", "matplotlib>=3.7"]
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+pythonpath = ["src"]
